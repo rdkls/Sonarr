@@ -29,13 +29,13 @@ namespace NzbDrone.Core.DecisionEngine
         {
             var comparers = new List<CompareDelegate>
             {
+                ComparePeersIfTorrent,
                 CompareQuality,
                 CompareCustomFormatScore,
                 CompareProtocol,
                 CompareEpisodeCount,
                 CompareEpisodeNumber,
                 CompareIndexerPriority,
-                ComparePeersIfTorrent,
                 CompareAgeIfUsenet,
                 CompareSize
             };
